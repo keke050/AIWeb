@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Pulse 资讯 | 实时追踪AI动态</title>
+    <meta
+      name="description"
+      content="AI Pulse 实时追踪 AI 领域最新资讯、技术突破、行业应用与政策动态，支持分类筛选与一键刷新。"
+    />
+    <meta name="theme-color" content="#0066FF" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="ambient orb orb-1" aria-hidden="true"></div>
+    <div class="ambient orb orb-2" aria-hidden="true"></div>
+    <div class="ambient grid" aria-hidden="true"></div>
+
+    <header class="topbar glass">
+      <div class="logo">
+        <span class="logo-mark">AI</span>
+        <div class="logo-text">
+          <span class="brand">AI Pulse</span>
+          <span class="tagline">实时 AI 情报站</span>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a class="active" href="/">首页</a>
+        <a href="/latest.html">最新资讯</a>
+        <a href="/blogs.html">技术博客</a>
+        <a href="/apps.html">行业应用</a>
+        <a href="/tools.html">AI 工具推荐</a>
+        <a href="/global.html">外文资讯</a>
+        <a href="/about.html">关于我们</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="mode-toggle" type="button" aria-pressed="false">
+          <span class="mode-icon">日间</span>
+          模式切换
+        </button>
+      </div>
+    </header>
+
+    <main class="page" id="home">
+      <section class="headline" id="latest">
+        <div class="headline-intro">
+          <p class="eyebrow">AI 实时资讯 · 技术突破 · 行业应用 · 政策动态</p>
+          <h1>聚焦AI前沿，捕捉关键变化</h1>
+          <p class="subhead">
+            聚合国内权威信源与一线技术博客，保留原始来源与发布时间，支持快速筛选、实时滚动与一键刷新。
+          </p>
+          <div class="headline-stats">
+            <div>
+              <span class="stat-value" data-stat="items">--</span>
+              <span class="stat-label">今日抓取资讯</span>
+            </div>
+            <div>
+              <span class="stat-value" data-stat="sources">--</span>
+              <span class="stat-label">覆盖信源</span>
+            </div>
+            <div>
+              <span class="stat-value">24/7</span>
+              <span class="stat-label">实时更新</span>
+            </div>
+          </div>
+        </div>
+        <div class="carousel glass" aria-label="AI 头条轮播">
+          <div class="carousel-track">
+            <article class="carousel-slide placeholder">
+              <div class="slide-content">
+                <span class="slide-tag">#加载中</span>
+                <h2>正在抓取最新 AI 重磅资讯</h2>
+                <p>请稍候，头条资讯即将呈现。</p>
+              </div>
+            </article>
+          </div>
+          <div class="carousel-controls">
+            <button class="carousel-btn prev" type="button" aria-label="上一条">‹</button>
+            <div class="carousel-dots" role="tablist" aria-label="头条切换"></div>
+            <button class="carousel-btn next" type="button" aria-label="下一条">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="live-stream glass">
+        <div class="live-header">
+          <span class="pulse"></span>
+          <h2>实时动态</h2>
+          <span class="live-sub">滚动展示最新抓取资讯</span>
+          <span class="update-time">更新时间：--</span>
+        </div>
+        <div class="ticker" aria-live="polite">
+          <div class="ticker-track"></div>
+        </div>
+      </section>
+
+      <section class="main-grid">
+        <div class="content">
+          <div class="section-header">
+            <div>
+              <h2>分类资讯</h2>
+              <p>
+                点击分类即可快速筛选相关内容，卡片支持阅读速览与阅读原文。
+                <span class="news-count">当前加载：-- 条</span>
+              </p>
+            </div>
+            <button class="refresh-btn" type="button">刷新</button>
+          </div>
+          <div class="filters" role="tablist" aria-label="资讯分类">
+            <button class="filter-btn active" type="button" data-filter="all" data-label="全部">
+              全部
+            </button>
+            <button class="filter-btn" type="button" data-filter="ml" data-label="机器学习">
+              机器学习
+            </button>
+            <button class="filter-btn" type="button" data-filter="cv" data-label="计算机视觉">
+              计算机视觉
+            </button>
+            <button class="filter-btn" type="button" data-filter="nlp" data-label="NLP">
+              NLP
+            </button>
+            <button class="filter-btn" type="button" data-filter="aigc" data-label="AIGC">
+              AIGC
+            </button>
+            <button class="filter-btn" type="button" data-filter="robotics" data-label="机器人">
+              机器人
+            </button>
+          </div>
+
+          <div class="news-grid"></div>
+          <div class="news-pagination" aria-label="资讯分页">
+            <button class="page-btn prev" type="button">上一页</button>
+            <span class="page-indicator">1 / 1</span>
+            <button class="page-btn next" type="button">下一页</button>
+          </div>
+          <div class="empty-state">
+            暂未抓取到该分类资讯，请稍后刷新或切换分类。
+          </div>
+        </div>
+
+        <aside class="sidebar">
+          <div class="sidebar-card glass">
+            <h3><a class="event-link" href="/ranking.html">热门文章排行</a></h3>
+            <ol class="rank-list"></ol>
+          </div>
+
+          <div class="sidebar-card glass">
+            <h3><a class="event-link" href="/events.html">AI 会议 / 活动</a></h3>
+            <div class="event-list"></div>
+          </div>
+
+          <div class="sidebar-card glass">
+            <h3><a class="event-link" href="/subscribe.html">订阅入口</a></h3>
+            <p>订阅 AI Pulse，每周获取精选行业情报与技术趋势。</p>
+            <form class="subscribe-form">
+              <input type="email" placeholder="输入邮箱地址" required />
+              <button type="submit">订阅</button>
+            </form>
+            <small class="privacy">我们尊重你的隐私，不会分享你的信息。</small>
+            <a class="event-link" href="/about.html">了解我们如何处理内容</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer glass">
+      <div>
+        <h4>关于我们</h4>
+        <p>
+          AI Pulse 专注于人工智能领域资讯聚合与趋势观察，覆盖研究、产品、行业应用与政策动态。
+        </p>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>contact@aipulse.cn</p>
+        <p>AI Pulse 编辑部</p>
+      </div>
+      <div>
+        <h4>版权信息</h4>
+        <p>© 2026 AI Pulse. 保留所有权利。</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

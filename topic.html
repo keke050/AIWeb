@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>专题资讯 | AI Pulse</title>
+    <meta name="theme-color" content="#0066FF" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="list-page" data-page="topic" data-lang="all">
+    <div class="ambient orb orb-1" aria-hidden="true"></div>
+    <div class="ambient orb orb-2" aria-hidden="true"></div>
+    <div class="ambient grid" aria-hidden="true"></div>
+
+    <header class="topbar glass">
+      <div class="logo">
+        <span class="logo-mark">AI</span>
+        <div class="logo-text">
+          <span class="brand">AI Pulse</span>
+          <span class="tagline">实时 AI 情报站</span>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="/">首页</a>
+        <a href="/latest.html">最新资讯</a>
+        <a href="/blogs.html">技术博客</a>
+        <a href="/apps.html">行业应用</a>
+        <a href="/tools.html">AI 工具推荐</a>
+        <a href="/global.html">外文资讯</a>
+        <a href="/about.html">关于我们</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="mode-toggle" href="/">返回首页</a>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="list-hero glass">
+        <div>
+          <p class="eyebrow">专题聚合 · 相关资讯</p>
+          <h1>专题资讯</h1>
+          <p class="subhead">
+            根据选中对象聚合相关新闻与深度内容。
+          </p>
+        </div>
+        <div class="list-meta">
+          <span class="update-time">更新时间：-</span>
+          <span class="source-count">信源：-</span>
+          <span class="list-count">已加载--条</span>
+        </div>
+      </section>
+
+      <section class="list-controls">
+        <div class="filters" role="tablist" aria-label="资讯分类">
+          <button class="filter-btn active" type="button" data-filter="all" data-label="全部">
+            全部
+          </button>
+          <button class="filter-btn" type="button" data-filter="ml" data-label="机器学习">
+            机器学习
+          </button>
+          <button class="filter-btn" type="button" data-filter="cv" data-label="计算机视觉">
+            计算机视觉
+          </button>
+          <button class="filter-btn" type="button" data-filter="nlp" data-label="NLP">
+            NLP
+          </button>
+          <button class="filter-btn" type="button" data-filter="aigc" data-label="AIGC">
+            AIGC
+          </button>
+          <button class="filter-btn" type="button" data-filter="robotics" data-label="机器人">
+            机器人
+          </button>
+        </div>
+        <button class="refresh-btn" type="button">刷新</button>
+      </section>
+
+      <section>
+        <div class="news-grid"></div>
+        <div class="empty-state">暂无资讯，请稍后刷新。</div>
+        <button class="load-more" type="button">加载更多</button>
+      </section>
+    </main>
+
+    <footer class="footer glass">
+      <div>
+        <h4>关于我们</h4>
+        <p>
+          AI Pulse 专注于人工智能领域资讯聚合与趋势观察，覆盖研究、产品、行业应用与政策动态。
+        </p>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>contact@aipulse.cn</p>
+        <p>AI Pulse 编辑部</p>
+      </div>
+      <div>
+        <h4>版权信息</h4>
+        <p>© 2026 AI Pulse. 保留所有权利。</p>
+      </div>
+    </footer>
+
+    <script src="list-page.js"></script>
+  </body>
+</html>

@@ -1,0 +1,181 @@
+[
+  {
+    "id": "people-home",
+    "name": "人民网",
+    "source": "人民网",
+    "url": "https://rsshub.app/people",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["权威", "综合"],
+    "keywords": ["AI", "人工智能", "大模型", "AIGC", "生成式", "机器学习", "智能", "算力", "芯片"]
+  },
+  {
+    "id": "tmtpost-new",
+    "name": "钛媒体",
+    "source": "钛媒体",
+    "url": "https://rsshub.app/tmtpost/new",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["科技", "行业"],
+    "keywords": ["AI", "人工智能", "大模型", "AIGC", "生成式", "机器学习", "智能"]
+  },
+  {
+    "id": "tmtpost-agi",
+    "name": "钛媒体 AGI",
+    "source": "钛媒体",
+    "url": "https://rsshub.app/tmtpost/column/6916385",
+    "category": "aigc",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["AGI", "行业"],
+    "keywords": ["AI", "AGI", "大模型", "AIGC", "生成式"]
+  },
+  {
+    "id": "qbitai-news",
+    "name": "量子位 资讯",
+    "source": "量子位",
+    "url": "https://rsshub.app/qbitai/category/资讯",
+    "category": "aigc",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["前沿", "产品"]
+  },
+  {
+    "id": "qbitai-llm",
+    "name": "量子位 大语言模型",
+    "source": "量子位",
+    "url": "https://rsshub.app/qbitai/tag/大语言模型",
+    "category": "nlp",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["大模型", "产品"]
+  },
+  {
+    "id": "geekpark-ai",
+    "name": "极客公园 AI 新浪潮观察",
+    "source": "极客公园",
+    "url": "https://rsshub.app/geekpark/304",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["观察", "行业"],
+    "keywords": ["AI", "人工智能", "大模型", "AIGC", "生成式", "机器学习", "智能"]
+  },
+  {
+    "id": "huxiu-ai-tag",
+    "name": "虎嗅 AI 标签",
+    "source": "虎嗅",
+    "url": "https://rsshub.app/huxiu/tag/291",
+    "category": "general",
+    "section": "industry",
+    "lang": "cn",
+    "tags": ["行业", "商业"]
+  },
+  {
+    "id": "sspai-ai-tag",
+    "name": "少数派 AI 标签",
+    "source": "少数派",
+    "url": "https://rsshub.app/sspai/tag/AI",
+    "category": "general",
+    "section": "tools",
+    "lang": "cn",
+    "tags": ["工具", "产品"]
+  },
+  {
+    "id": "ithome-ai-tag",
+    "name": "IT之家 AI 标签",
+    "source": "IT之家",
+    "url": "https://rsshub.app/ithome/tag/ai",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["快讯"]
+  },
+  {
+    "id": "leiphone-newsflash",
+    "name": "雷锋网 资讯快报",
+    "source": "雷锋网",
+    "url": "https://rsshub.app/leiphone/newsflash",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["快讯", "行业"],
+    "keywords": ["AI", "人工智能", "大模型", "AIGC", "生成式", "机器学习", "智能"]
+  },
+  {
+    "id": "newseed-latest",
+    "name": "新芽",
+    "source": "新芽",
+    "url": "https://rsshub.app/newseed/latest",
+    "category": "general",
+    "section": "industry",
+    "lang": "cn",
+    "tags": ["创业", "行业"],
+    "keywords": ["AI", "人工智能", "大模型", "AIGC", "生成式", "机器学习", "智能"]
+  },
+  {
+    "id": "36kr-hot",
+    "name": "36氪 热榜",
+    "source": "36氪",
+    "url": "https://rsshub.app/36kr/hot-list",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["热榜", "行业"],
+    "keywords": ["AI", "人工智能", "大模型", "AIGC", "生成式", "机器学习", "智能"]
+  },
+  {
+    "id": "ifanr-digest",
+    "name": "爱范儿 Digest",
+    "source": "爱范儿",
+    "url": "https://rsshub.app/ifanr/digest",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["科技", "产品"],
+    "keywords": ["AI", "人工智能", "大模型", "AIGC", "生成式", "机器学习", "智能"]
+  },
+  {
+    "id": "arxiv-cs-lg",
+    "name": "arXiv cs.LG",
+    "source": "arXiv",
+    "url": "https://export.arxiv.org/rss/cs.LG",
+    "category": "ml",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["论文", "研究"]
+  },
+  {
+    "id": "arxiv-stat-ml",
+    "name": "arXiv stat.ML",
+    "source": "arXiv",
+    "url": "https://export.arxiv.org/rss/stat.ML",
+    "category": "ml",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["论文", "研究"]
+  },
+  {
+    "id": "arxiv-cs-ir",
+    "name": "arXiv cs.IR",
+    "source": "arXiv",
+    "url": "https://export.arxiv.org/rss/cs.IR",
+    "category": "nlp",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["论文", "检索"]
+  },
+  {
+    "id": "hackernews",
+    "name": "Hacker News",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/rss",
+    "category": "general",
+    "section": "latest",
+    "lang": "en",
+    "tags": ["社区", "趋势"],
+    "keywords": ["AI", "artificial intelligence", "LLM", "GPT", "AIGC", "machine learning"]
+  }
+]

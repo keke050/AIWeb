@@ -1,0 +1,843 @@
+{
+  "blogs": [
+    {
+      "slug": "openai-blog",
+      "name": "OpenAI Blog",
+      "summary": "官方研究与产品发布动态，关注模型能力与安全实践。",
+      "tags": ["官方", "研究"],
+      "keywords": ["OpenAI", "GPT", "ChatGPT", "Sora", "对齐"],
+      "url": "https://openai.com/news/",
+      "image": "https://logo.clearbit.com/openai.com"
+    },
+    {
+      "slug": "deepmind-blog",
+      "name": "DeepMind Blog",
+      "summary": "前沿研究与应用成果，覆盖基础模型与科学发现。",
+      "tags": ["研究", "实验室"],
+      "keywords": ["DeepMind", "Gemini", "AlphaFold", "AI"],
+      "url": "https://deepmind.google/discover/blog/",
+      "image": "https://logo.clearbit.com/deepmind.google"
+    },
+    {
+      "slug": "google-research",
+      "name": "Google Research",
+      "summary": "Google 研究博客，覆盖模型、系统、数据与应用。",
+      "tags": ["研究", "工程"],
+      "keywords": ["Google Research", "Gemini", "TensorFlow", "AI"],
+      "url": "https://research.google/blog/",
+      "image": "https://logo.clearbit.com/google.com"
+    },
+    {
+      "slug": "microsoft-ai",
+      "name": "Microsoft AI Blog",
+      "summary": "微软 AI 研究与产品更新，聚焦 Copilot 与企业落地。",
+      "tags": ["企业", "产品"],
+      "keywords": ["Microsoft", "Copilot", "Azure AI", "AI"],
+      "url": "https://blogs.microsoft.com/ai/",
+      "image": "https://logo.clearbit.com/microsoft.com"
+    },
+    {
+      "slug": "meta-ai",
+      "name": "Meta AI Blog",
+      "summary": "Meta AI 研究与开源进展，关注 Llama 与多模态。",
+      "tags": ["研究", "开源"],
+      "keywords": ["Meta AI", "Llama", "AI", "开源"],
+      "url": "https://ai.meta.com/blog/",
+      "image": "https://logo.clearbit.com/meta.com"
+    },
+    {
+      "slug": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "summary": "开源社区与模型生态动态，聚焦 Transformers 与 Diffusers。",
+      "tags": ["开源", "社区"],
+      "keywords": ["Hugging Face", "Transformers", "Diffusers", "AI"],
+      "url": "https://huggingface.co/blog",
+      "image": "https://logo.clearbit.com/huggingface.co"
+    },
+    {
+      "slug": "nvidia-dev",
+      "name": "NVIDIA Developer Blog",
+      "summary": "GPU 与加速栈实践，覆盖训练、推理与部署优化。",
+      "tags": ["工程", "算力"],
+      "keywords": ["NVIDIA", "CUDA", "TensorRT", "GPU", "AI"],
+      "url": "https://developer.nvidia.com/blog/",
+      "image": "https://logo.clearbit.com/nvidia.com"
+    },
+    {
+      "slug": "aws-ml",
+      "name": "AWS Machine Learning Blog",
+      "summary": "云端机器学习实践与架构案例。",
+      "tags": ["云端", "工程"],
+      "keywords": ["AWS", "SageMaker", "AI", "机器学习"],
+      "url": "https://aws.amazon.com/blogs/machine-learning/",
+      "image": "https://logo.clearbit.com/aws.amazon.com"
+    },
+    {
+      "slug": "anthropic-blog",
+      "name": "Anthropic Blog",
+      "summary": "对齐、安全与模型能力研究动态。",
+      "tags": ["安全", "研究"],
+      "keywords": ["Anthropic", "Claude", "对齐", "AI"],
+      "url": "https://www.anthropic.com/news",
+      "image": "https://logo.clearbit.com/anthropic.com"
+    },
+    {
+      "slug": "mittr-ai",
+      "name": "MIT Technology Review AI",
+      "summary": "权威科技媒体的 AI 观察与评论。",
+      "tags": ["媒体", "评论"],
+      "keywords": ["MIT Tech Review", "AI", "人工智能"],
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+      "image": "https://logo.clearbit.com/technologyreview.com"
+    },
+    {
+      "slug": "bair-blog",
+      "name": "BAIR Blog",
+      "summary": "伯克利 AI 研究成果与实验室进展。",
+      "tags": ["学术", "研究"],
+      "keywords": ["BAIR", "Berkeley", "AI", "机器学习"],
+      "url": "https://bair.berkeley.edu/blog/",
+      "image": "https://logo.clearbit.com/berkeley.edu"
+    },
+    {
+      "slug": "stanford-hai",
+      "name": "Stanford HAI",
+      "summary": "斯坦福 HAI 研究动态与趋势报告。",
+      "tags": ["学术", "趋势"],
+      "keywords": ["Stanford", "HAI", "AI", "研究"],
+      "url": "https://hai.stanford.edu/news",
+      "image": "https://logo.clearbit.com/stanford.edu"
+    },
+    {
+      "slug": "google-ai-blog",
+      "name": "Google AI Blog",
+      "summary": "Google AI 进展与产品实践。",
+      "tags": ["官方", "AI"],
+      "keywords": ["Google", "Gemini", "AI", "生成式"],
+      "url": "https://blog.google/technology/ai/",
+      "image": "https://logo.clearbit.com/google.com"
+    },
+    {
+      "slug": "apple-ml",
+      "name": "Apple Machine Learning Research",
+      "summary": "苹果机器学习研究与论文解读。",
+      "tags": ["研究", "论文"],
+      "keywords": ["Apple", "机器学习", "视觉", "NLP"],
+      "url": "https://machinelearning.apple.com/",
+      "image": "https://logo.clearbit.com/apple.com"
+    },
+    {
+      "slug": "amazon-science",
+      "name": "Amazon Science",
+      "summary": "Amazon 科研博客，覆盖 AI、系统与应用。",
+      "tags": ["研究", "工程"],
+      "keywords": ["Amazon", "AI", "机器学习", "深度学习"],
+      "url": "https://www.amazon.science/blog",
+      "image": "https://logo.clearbit.com/amazon.com"
+    },
+    {
+      "slug": "ibm-research",
+      "name": "IBM Research Blog",
+      "summary": "IBM 研究动态，关注 AI 与企业技术。",
+      "tags": ["研究", "企业"],
+      "keywords": ["IBM", "AI", "机器学习", "企业"],
+      "url": "https://research.ibm.com/blog",
+      "image": "https://logo.clearbit.com/ibm.com"
+    },
+    {
+      "slug": "adobe-research",
+      "name": "Adobe Research",
+      "summary": "Adobe 研究新闻，聚焦生成式与创意工具。",
+      "tags": ["研究", "产品"],
+      "keywords": ["Adobe", "生成式", "图像", "AI"],
+      "url": "https://research.adobe.com/news/",
+      "image": "https://logo.clearbit.com/adobe.com"
+    },
+    {
+      "slug": "salesforce-ai",
+      "name": "Salesforce AI Research",
+      "summary": "企业级 AI 研究与平台实践。",
+      "tags": ["企业", "研究"],
+      "keywords": ["Salesforce", "AI", "平台", "企业"],
+      "url": "https://blog.salesforceairesearch.com/",
+      "image": "https://logo.clearbit.com/salesforce.com"
+    },
+    {
+      "slug": "ai2-blog",
+      "name": "AI2 Blog",
+      "summary": "Allen Institute for AI 的研究与项目更新。",
+      "tags": ["研究", "学术"],
+      "keywords": ["AI2", "AllenAI", "AI", "研究"],
+      "url": "https://allenai.org/blog",
+      "image": "https://logo.clearbit.com/allenai.org"
+    },
+    {
+      "slug": "mistral-news",
+      "name": "Mistral AI News",
+      "summary": "Mistral 模型发布与技术动态。",
+      "tags": ["产品", "模型"],
+      "keywords": ["Mistral", "LLM", "模型", "AI"],
+      "url": "https://mistral.ai/news",
+      "image": "https://logo.clearbit.com/mistral.ai"
+    },
+    {
+      "slug": "cohere-blog",
+      "name": "Cohere Blog",
+      "summary": "NLP 与企业应用实践。",
+      "tags": ["产品", "NLP"],
+      "keywords": ["Cohere", "NLP", "LLM", "AI"],
+      "url": "https://cohere.com/blog",
+      "image": "https://logo.clearbit.com/cohere.com"
+    },
+    {
+      "slug": "stability-ai",
+      "name": "Stability AI News",
+      "summary": "生成式模型与社区动态。",
+      "tags": ["生成式", "社区"],
+      "keywords": ["Stability AI", "Diffusion", "图像", "AI"],
+      "url": "https://stability.ai/news",
+      "image": "https://logo.clearbit.com/stability.ai"
+    },
+    {
+      "slug": "runway-blog",
+      "name": "Runway Blog",
+      "summary": "生成式视频与创意工具动态。",
+      "tags": ["视频", "AIGC"],
+      "keywords": ["Runway", "视频生成", "AIGC", "AI"],
+      "url": "https://runwayml.com/blog",
+      "image": "https://logo.clearbit.com/runwayml.com"
+    },
+    {
+      "slug": "openmmlab",
+      "name": "OpenMMLab",
+      "summary": "开源视觉与多模态工具链更新。",
+      "tags": ["开源", "视觉"],
+      "keywords": ["OpenMMLab", "CV", "多模态", "AI"],
+      "url": "https://openmmlab.com/news",
+      "image": "https://logo.clearbit.com/openmmlab.com"
+    },
+    {
+      "slug": "bytedance-ai",
+      "name": "ByteDance AI Lab",
+      "summary": "字节跳动 AI Lab 研究与技术分享。",
+      "tags": ["研究", "实验室"],
+      "keywords": ["ByteDance", "AI Lab", "大模型", "多模态"],
+      "url": "https://ailab.bytedance.com/blog",
+      "image": "https://logo.clearbit.com/bytedance.com"
+    },
+    {
+      "slug": "tencent-ai",
+      "name": "Tencent AI Lab",
+      "summary": "腾讯 AI 实验室研究动态。",
+      "tags": ["研究", "实验室"],
+      "keywords": ["Tencent", "AI Lab", "机器学习", "计算机视觉"],
+      "url": "https://ai.tencent.com/ailab/en/news",
+      "image": "https://logo.clearbit.com/tencent.com"
+    },
+    {
+      "slug": "baidu-research",
+      "name": "Baidu Research Blog",
+      "summary": "百度研究院 AI 技术与论文分享。",
+      "tags": ["研究", "论文"],
+      "keywords": ["Baidu", "AI", "ERNIE", "大模型"],
+      "url": "https://research.baidu.com/Blog",
+      "image": "https://logo.clearbit.com/baidu.com"
+    },
+    {
+      "slug": "huawei-noah",
+      "name": "Huawei Noah's Ark Lab",
+      "summary": "诺亚方舟实验室研究成果与论文。",
+      "tags": ["研究", "实验室"],
+      "keywords": ["Huawei", "Noah", "大模型", "AI"],
+      "url": "https://www.noahlab.com.hk/#/blog",
+      "image": "https://logo.clearbit.com/huawei.com"
+    },
+    {
+      "slug": "stanford-crfm",
+      "name": "Stanford CRFM",
+      "summary": "基础模型研究与评测项目。",
+      "tags": ["研究", "评测"],
+      "keywords": ["CRFM", "Foundation Model", "评测", "AI"],
+      "url": "https://crfm.stanford.edu/blog",
+      "image": "https://logo.clearbit.com/stanford.edu"
+    },
+    {
+      "slug": "berkeley-riselab",
+      "name": "Berkeley RISELab",
+      "summary": "数据系统与机器学习基础设施。",
+      "tags": ["系统", "研究"],
+      "keywords": ["RISELab", "Berkeley", "AI", "系统"],
+      "url": "https://rise.cs.berkeley.edu/blog/",
+      "image": "https://logo.clearbit.com/berkeley.edu"
+    },
+    {
+      "slug": "mit-csail",
+      "name": "MIT CSAIL News",
+      "summary": "MIT CSAIL 研究新闻与成果。",
+      "tags": ["学术", "研究"],
+      "keywords": ["MIT", "CSAIL", "AI", "研究"],
+      "url": "https://www.csail.mit.edu/news",
+      "image": "https://logo.clearbit.com/mit.edu"
+    },
+    {
+      "slug": "openai-research",
+      "name": "OpenAI Research",
+      "summary": "OpenAI 研究论文与技术公告。",
+      "tags": ["研究", "论文"],
+      "keywords": ["OpenAI", "Research", "LLM", "AI"],
+      "url": "https://openai.com/research/",
+      "image": "https://logo.clearbit.com/openai.com"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "openai-api",
+      "name": "OpenAI API",
+      "summary": "模型能力与企业级接口，覆盖推理、工具调用与多模态。",
+      "tags": ["平台", "API"],
+      "keywords": ["OpenAI", "API", "GPT", "ChatGPT"],
+      "url": "https://openai.com/api/",
+      "image": "https://logo.clearbit.com/openai.com"
+    },
+    {
+      "slug": "codex",
+      "name": "Codex",
+      "summary": "面向编程任务的模型能力与开发者场景。",
+      "tags": ["编程", "LLM"],
+      "keywords": ["Codex", "代码生成", "OpenAI"],
+      "url": "https://openai.com/codex/",
+      "image": "https://logo.clearbit.com/openai.com"
+    },
+    {
+      "slug": "openclaw",
+      "name": "OpenClaw",
+      "summary": "社区 AI 工具探索，聚焦自动化与 Agent 实践。",
+      "tags": ["社区", "自动化"],
+      "keywords": ["OpenClaw", "Agent", "自动化"],
+      "url": "https://openclaw.ai/",
+      "image": "https://logo.clearbit.com/openclaw.ai"
+    },
+    {
+      "slug": "langchain",
+      "name": "LangChain",
+      "summary": "LLM 应用开发框架，支持检索、工具与工作流编排。",
+      "tags": ["框架", "应用"],
+      "keywords": ["LangChain", "LLM", "Agent", "RAG"],
+      "url": "https://www.langchain.com/",
+      "image": "https://logo.clearbit.com/langchain.com"
+    },
+    {
+      "slug": "llamaindex",
+      "name": "LlamaIndex",
+      "summary": "知识索引与检索增强生成的工程组件。",
+      "tags": ["RAG", "数据"],
+      "keywords": ["LlamaIndex", "RAG", "检索增强"],
+      "url": "https://www.llamaindex.ai/",
+      "image": "https://logo.clearbit.com/llamaindex.ai"
+    },
+    {
+      "slug": "huggingface",
+      "name": "Hugging Face",
+      "summary": "模型与数据集生态平台，提供训练、部署与评测工具。",
+      "tags": ["平台", "开源"],
+      "keywords": ["Hugging Face", "Transformers", "Diffusers"],
+      "url": "https://huggingface.co/",
+      "image": "https://logo.clearbit.com/huggingface.co"
+    },
+    {
+      "slug": "replicate",
+      "name": "Replicate",
+      "summary": "模型部署与调用平台，支持多种开源模型。",
+      "tags": ["部署", "平台"],
+      "keywords": ["Replicate", "模型部署", "API"],
+      "url": "https://replicate.com/",
+      "image": "https://logo.clearbit.com/replicate.com"
+    },
+    {
+      "slug": "weights-biases",
+      "name": "Weights & Biases",
+      "summary": "模型训练与实验管理平台。",
+      "tags": ["训练", "实验"],
+      "keywords": ["Weights & Biases", "W&B", "训练", "评测"],
+      "url": "https://wandb.ai/",
+      "image": "https://logo.clearbit.com/wandb.ai"
+    },
+    {
+      "slug": "vercel-ai-sdk",
+      "name": "Vercel AI SDK",
+      "summary": "构建 AI 应用的前后端 SDK，支持流式与工具调用。",
+      "tags": ["SDK", "前端"],
+      "keywords": ["Vercel", "AI SDK", "流式"],
+      "url": "https://sdk.vercel.ai/",
+      "image": "https://logo.clearbit.com/vercel.com"
+    },
+    {
+      "slug": "pinecone",
+      "name": "Pinecone",
+      "summary": "向量数据库与检索基础设施。",
+      "tags": ["向量库", "检索"],
+      "keywords": ["Pinecone", "向量数据库", "RAG"],
+      "url": "https://www.pinecone.io/",
+      "image": "https://logo.clearbit.com/pinecone.io"
+    },
+    {
+      "slug": "weaviate",
+      "name": "Weaviate",
+      "summary": "开源向量数据库，支持混合检索与结构化数据。",
+      "tags": ["向量库", "开源"],
+      "keywords": ["Weaviate", "向量数据库", "检索"],
+      "url": "https://weaviate.io/",
+      "image": "https://logo.clearbit.com/weaviate.io"
+    },
+    {
+      "slug": "milvus",
+      "name": "Milvus",
+      "summary": "高性能向量数据库，适配大规模检索场景。",
+      "tags": ["向量库", "开源"],
+      "keywords": ["Milvus", "向量数据库", "检索"],
+      "url": "https://milvus.io/",
+      "image": "https://logo.clearbit.com/milvus.io"
+    },
+    {
+      "slug": "qdrant",
+      "name": "Qdrant",
+      "summary": "向量数据库与向量检索服务。",
+      "tags": ["向量库", "检索"],
+      "keywords": ["Qdrant", "向量数据库", "检索"],
+      "url": "https://qdrant.tech/",
+      "image": "https://logo.clearbit.com/qdrant.tech"
+    },
+    {
+      "slug": "chroma",
+      "name": "Chroma",
+      "summary": "轻量向量数据库，适合本地与原型开发。",
+      "tags": ["向量库", "原型"],
+      "keywords": ["Chroma", "向量数据库", "检索"],
+      "url": "https://www.trychroma.com/",
+      "image": "https://logo.clearbit.com/trychroma.com"
+    },
+    {
+      "slug": "ollama",
+      "name": "Ollama",
+      "summary": "本地大模型运行与管理工具。",
+      "tags": ["本地", "部署"],
+      "keywords": ["Ollama", "本地大模型", "推理"],
+      "url": "https://ollama.com/",
+      "image": "https://logo.clearbit.com/ollama.com"
+    },
+    {
+      "slug": "lm-studio",
+      "name": "LM Studio",
+      "summary": "本地模型体验与管理工具。",
+      "tags": ["本地", "体验"],
+      "keywords": ["LM Studio", "本地模型", "推理"],
+      "url": "https://lmstudio.ai/",
+      "image": "https://logo.clearbit.com/lmstudio.ai"
+    },
+    {
+      "slug": "dify",
+      "name": "Dify",
+      "summary": "面向业务场景的 AI 应用构建平台。",
+      "tags": ["平台", "应用"],
+      "keywords": ["Dify", "AI 应用", "工作流"],
+      "url": "https://dify.ai/",
+      "image": "https://logo.clearbit.com/dify.ai"
+    },
+    {
+      "slug": "flowise",
+      "name": "Flowise",
+      "summary": "可视化 LLM 工作流搭建工具。",
+      "tags": ["工作流", "低代码"],
+      "keywords": ["Flowise", "工作流", "LLM"],
+      "url": "https://flowiseai.com/",
+      "image": "https://logo.clearbit.com/flowiseai.com"
+    },
+    {
+      "slug": "crewai",
+      "name": "CrewAI",
+      "summary": "多 Agent 协作框架与编排方案。",
+      "tags": ["Agent", "协作"],
+      "keywords": ["CrewAI", "Agent", "协作"],
+      "url": "https://www.crewai.com/",
+      "image": "https://logo.clearbit.com/crewai.com"
+    },
+    {
+      "slug": "anthropic-api",
+      "name": "Anthropic API",
+      "summary": "Claude 模型的企业级 API 与安全能力。",
+      "tags": ["API", "LLM"],
+      "keywords": ["Anthropic", "Claude", "API", "LLM"],
+      "url": "https://www.anthropic.com/api",
+      "image": "https://logo.clearbit.com/anthropic.com"
+    },
+    {
+      "slug": "gemini-api",
+      "name": "Google Gemini API",
+      "summary": "Google Gemini 多模态 API 与开发工具。",
+      "tags": ["API", "多模态"],
+      "keywords": ["Gemini", "Google", "API", "多模态"],
+      "url": "https://ai.google.dev/",
+      "image": "https://logo.clearbit.com/google.com"
+    },
+    {
+      "slug": "vertex-ai",
+      "name": "Google Vertex AI",
+      "summary": "云端模型训练、部署与管理平台。",
+      "tags": ["平台", "云端"],
+      "keywords": ["Vertex AI", "Google Cloud", "平台", "部署"],
+      "url": "https://cloud.google.com/vertex-ai",
+      "image": "https://logo.clearbit.com/google.com"
+    },
+    {
+      "slug": "azure-openai",
+      "name": "Azure OpenAI Service",
+      "summary": "微软云上的 OpenAI 企业级服务。",
+      "tags": ["云端", "API"],
+      "keywords": ["Azure OpenAI", "Microsoft", "API"],
+      "url": "https://azure.microsoft.com/products/ai-services/openai-service/",
+      "image": "https://logo.clearbit.com/microsoft.com"
+    },
+    {
+      "slug": "aws-bedrock",
+      "name": "AWS Bedrock",
+      "summary": "AWS 托管的大模型服务与工具链。",
+      "tags": ["云端", "平台"],
+      "keywords": ["Bedrock", "AWS", "LLM"],
+      "url": "https://aws.amazon.com/bedrock/",
+      "image": "https://logo.clearbit.com/aws.amazon.com"
+    },
+    {
+      "slug": "mistral-api",
+      "name": "Mistral AI",
+      "summary": "开源与商用 LLM 服务。",
+      "tags": ["API", "模型"],
+      "keywords": ["Mistral", "LLM", "API", "模型"],
+      "url": "https://mistral.ai/",
+      "image": "https://logo.clearbit.com/mistral.ai"
+    },
+    {
+      "slug": "cohere-api",
+      "name": "Cohere",
+      "summary": "企业级 NLP 与生成式 API。",
+      "tags": ["API", "NLP"],
+      "keywords": ["Cohere", "NLP", "LLM", "API"],
+      "url": "https://cohere.com/",
+      "image": "https://logo.clearbit.com/cohere.com"
+    },
+    {
+      "slug": "stability-api",
+      "name": "Stability AI Platform",
+      "summary": "生成式图像与视频 API 平台。",
+      "tags": ["生成式", "图像"],
+      "keywords": ["Stability AI", "Diffusion", "图像", "API"],
+      "url": "https://platform.stability.ai/",
+      "image": "https://logo.clearbit.com/stability.ai"
+    },
+    {
+      "slug": "together-ai",
+      "name": "Together AI",
+      "summary": "开源模型推理与部署平台。",
+      "tags": ["平台", "推理"],
+      "keywords": ["Together AI", "推理", "LLM", "部署"],
+      "url": "https://www.together.ai/",
+      "image": "https://logo.clearbit.com/together.ai"
+    },
+    {
+      "slug": "fireworks-ai",
+      "name": "Fireworks AI",
+      "summary": "高性能推理与模型托管。",
+      "tags": ["推理", "部署"],
+      "keywords": ["Fireworks", "推理", "模型", "API"],
+      "url": "https://fireworks.ai/",
+      "image": "https://logo.clearbit.com/fireworks.ai"
+    },
+    {
+      "slug": "openrouter",
+      "name": "OpenRouter",
+      "summary": "多模型 API 路由与成本控制。",
+      "tags": ["API", "路由"],
+      "keywords": ["OpenRouter", "API", "LLM", "路由"],
+      "url": "https://openrouter.ai/",
+      "image": "https://logo.clearbit.com/openrouter.ai"
+    },
+    {
+      "slug": "groqcloud",
+      "name": "GroqCloud",
+      "summary": "低延迟推理与算力平台。",
+      "tags": ["推理", "加速"],
+      "keywords": ["Groq", "推理", "LLM", "加速"],
+      "url": "https://groq.com/",
+      "image": "https://logo.clearbit.com/groq.com"
+    },
+    {
+      "slug": "perplexity-api",
+      "name": "Perplexity API",
+      "summary": "检索增强的答案与 API 服务。",
+      "tags": ["API", "检索"],
+      "keywords": ["Perplexity", "检索", "RAG", "API"],
+      "url": "https://www.perplexity.ai/api",
+      "image": "https://logo.clearbit.com/perplexity.ai"
+    },
+    {
+      "slug": "runway",
+      "name": "Runway",
+      "summary": "生成式视频与创意工具平台。",
+      "tags": ["视频", "AIGC"],
+      "keywords": ["Runway", "视频生成", "AIGC", "AI"],
+      "url": "https://runwayml.com/",
+      "image": "https://logo.clearbit.com/runwayml.com"
+    },
+    {
+      "slug": "pika",
+      "name": "Pika",
+      "summary": "生成式视频创作工具。",
+      "tags": ["视频", "AIGC"],
+      "keywords": ["Pika", "视频生成", "AIGC", "AI"],
+      "url": "https://pika.art/",
+      "image": "https://logo.clearbit.com/pika.art"
+    },
+    {
+      "slug": "midjourney",
+      "name": "Midjourney",
+      "summary": "高质量图像生成平台。",
+      "tags": ["图像", "AIGC"],
+      "keywords": ["Midjourney", "图像生成", "AIGC"],
+      "url": "https://www.midjourney.com/",
+      "image": "https://logo.clearbit.com/midjourney.com"
+    },
+    {
+      "slug": "ideogram",
+      "name": "Ideogram",
+      "summary": "图像与文字生成平台。",
+      "tags": ["图像", "AIGC"],
+      "keywords": ["Ideogram", "图像生成", "AIGC"],
+      "url": "https://ideogram.ai/",
+      "image": "https://logo.clearbit.com/ideogram.ai"
+    },
+    {
+      "slug": "leonardo-ai",
+      "name": "Leonardo AI",
+      "summary": "创意图像生成与素材管理。",
+      "tags": ["图像", "AIGC"],
+      "keywords": ["Leonardo", "图像生成", "AIGC"],
+      "url": "https://leonardo.ai/",
+      "image": "https://logo.clearbit.com/leonardo.ai"
+    },
+    {
+      "slug": "elevenlabs",
+      "name": "ElevenLabs",
+      "summary": "高拟真语音生成与配音平台。",
+      "tags": ["语音", "生成式"],
+      "keywords": ["ElevenLabs", "语音生成", "TTS", "AI"],
+      "url": "https://elevenlabs.io/",
+      "image": "https://logo.clearbit.com/elevenlabs.io"
+    },
+    {
+      "slug": "suno",
+      "name": "Suno",
+      "summary": "音乐生成与创作工具。",
+      "tags": ["音乐", "生成式"],
+      "keywords": ["Suno", "音乐生成", "AIGC"],
+      "url": "https://suno.ai/",
+      "image": "https://logo.clearbit.com/suno.ai"
+    },
+    {
+      "slug": "modal",
+      "name": "Modal",
+      "summary": "弹性算力与模型部署平台。",
+      "tags": ["部署", "算力"],
+      "keywords": ["Modal", "部署", "推理", "算力"],
+      "url": "https://modal.com/",
+      "image": "https://logo.clearbit.com/modal.com"
+    },
+    {
+      "slug": "anyscale",
+      "name": "Anyscale",
+      "summary": "基于 Ray 的分布式 AI 平台。",
+      "tags": ["平台", "分布式"],
+      "keywords": ["Anyscale", "Ray", "分布式", "AI"],
+      "url": "https://www.anyscale.com/",
+      "image": "https://logo.clearbit.com/anyscale.com"
+    },
+    {
+      "slug": "bentoml",
+      "name": "BentoML",
+      "summary": "模型打包与部署的开源工具。",
+      "tags": ["部署", "开源"],
+      "keywords": ["BentoML", "部署", "MLOps"],
+      "url": "https://www.bentoml.com/",
+      "image": "https://logo.clearbit.com/bentoml.com"
+    },
+    {
+      "slug": "kserve",
+      "name": "KServe",
+      "summary": "Kubernetes 原生模型服务平台。",
+      "tags": ["部署", "开源"],
+      "keywords": ["KServe", "Kubernetes", "部署"],
+      "url": "https://kserve.github.io/",
+      "image": "https://logo.clearbit.com/kserve.github.io"
+    },
+    {
+      "slug": "mlflow",
+      "name": "MLflow",
+      "summary": "模型实验、追踪与管理平台。",
+      "tags": ["实验", "MLOps"],
+      "keywords": ["MLflow", "实验", "MLOps"],
+      "url": "https://mlflow.org/",
+      "image": "https://logo.clearbit.com/mlflow.org"
+    },
+    {
+      "slug": "kubeflow",
+      "name": "Kubeflow",
+      "summary": "面向机器学习的 Kubernetes 工具集。",
+      "tags": ["MLOps", "开源"],
+      "keywords": ["Kubeflow", "Kubernetes", "MLOps"],
+      "url": "https://www.kubeflow.org/",
+      "image": "https://logo.clearbit.com/kubeflow.org"
+    },
+    {
+      "slug": "label-studio",
+      "name": "Label Studio",
+      "summary": "多模态数据标注与审核平台。",
+      "tags": ["数据", "标注"],
+      "keywords": ["Label Studio", "标注", "数据"],
+      "url": "https://labelstud.io/",
+      "image": "https://logo.clearbit.com/labelstud.io"
+    },
+    {
+      "slug": "labelbox",
+      "name": "Labelbox",
+      "summary": "数据标注与模型质量闭环。",
+      "tags": ["数据", "标注"],
+      "keywords": ["Labelbox", "标注", "数据"],
+      "url": "https://labelbox.com/",
+      "image": "https://logo.clearbit.com/labelbox.com"
+    },
+    {
+      "slug": "scale-ai",
+      "name": "Scale AI",
+      "summary": "训练数据与评测服务。",
+      "tags": ["数据", "标注"],
+      "keywords": ["Scale AI", "数据", "标注"],
+      "url": "https://scale.com/",
+      "image": "https://logo.clearbit.com/scale.com"
+    },
+    {
+      "slug": "snorkel-ai",
+      "name": "Snorkel AI",
+      "summary": "弱监督与数据中心 AI 平台。",
+      "tags": ["数据", "弱监督"],
+      "keywords": ["Snorkel", "弱监督", "数据"],
+      "url": "https://snorkel.ai/",
+      "image": "https://logo.clearbit.com/snorkel.ai"
+    },
+    {
+      "slug": "arize-ai",
+      "name": "Arize AI",
+      "summary": "模型监控与评测平台。",
+      "tags": ["监控", "评测"],
+      "keywords": ["Arize", "监控", "评测", "MLOps"],
+      "url": "https://arize.com/",
+      "image": "https://logo.clearbit.com/arize.com"
+    },
+    {
+      "slug": "evidently-ai",
+      "name": "Evidently AI",
+      "summary": "开源模型监控与漂移检测。",
+      "tags": ["监控", "开源"],
+      "keywords": ["Evidently", "监控", "漂移", "MLOps"],
+      "url": "https://www.evidentlyai.com/",
+      "image": "https://logo.clearbit.com/evidentlyai.com"
+    },
+    {
+      "slug": "truera",
+      "name": "TruEra",
+      "summary": "模型可解释性与质量治理。",
+      "tags": ["评测", "治理"],
+      "keywords": ["TruEra", "治理", "评测"],
+      "url": "https://truera.com/",
+      "image": "https://logo.clearbit.com/truera.com"
+    },
+    {
+      "slug": "guardrails",
+      "name": "Guardrails AI",
+      "summary": "LLM 安全与质量控制工具。",
+      "tags": ["安全", "治理"],
+      "keywords": ["Guardrails", "安全", "LLM", "治理"],
+      "url": "https://www.guardrailsai.com/",
+      "image": "https://logo.clearbit.com/guardrailsai.com"
+    },
+    {
+      "slug": "haystack",
+      "name": "Haystack",
+      "summary": "面向 RAG 的开源框架。",
+      "tags": ["RAG", "开源"],
+      "keywords": ["Haystack", "RAG", "检索增强"],
+      "url": "https://www.deepset.ai/haystack/",
+      "image": "https://logo.clearbit.com/deepset.ai"
+    },
+    {
+      "slug": "jina-ai",
+      "name": "Jina AI",
+      "summary": "向量检索与神经搜索工具链。",
+      "tags": ["检索", "向量"],
+      "keywords": ["Jina AI", "向量", "检索"],
+      "url": "https://jina.ai/",
+      "image": "https://logo.clearbit.com/jina.ai"
+    },
+    {
+      "slug": "langgraph",
+      "name": "LangGraph",
+      "summary": "多 Agent 与流程编排框架。",
+      "tags": ["Agent", "编排"],
+      "keywords": ["LangGraph", "Agent", "工作流"],
+      "url": "https://www.langchain.com/langgraph",
+      "image": "https://logo.clearbit.com/langchain.com"
+    },
+    {
+      "slug": "opensearch",
+      "name": "OpenSearch",
+      "summary": "开源检索与向量搜索引擎。",
+      "tags": ["检索", "向量"],
+      "keywords": ["OpenSearch", "检索", "向量"],
+      "url": "https://opensearch.org/",
+      "image": "https://logo.clearbit.com/opensearch.org"
+    },
+    {
+      "slug": "elasticsearch",
+      "name": "Elasticsearch",
+      "summary": "搜索与向量检索平台。",
+      "tags": ["检索", "向量"],
+      "keywords": ["Elasticsearch", "检索", "向量"],
+      "url": "https://www.elastic.co/elasticsearch/",
+      "image": "https://logo.clearbit.com/elastic.co"
+    },
+    {
+      "slug": "pgvector",
+      "name": "pgvector",
+      "summary": "PostgreSQL 向量扩展。",
+      "tags": ["向量", "数据库"],
+      "keywords": ["pgvector", "向量", "数据库"],
+      "url": "https://pgvector.io/",
+      "image": "https://logo.clearbit.com/pgvector.io"
+    },
+    {
+      "slug": "redis-vector",
+      "name": "Redis Vector",
+      "summary": "Redis 向量索引与检索能力。",
+      "tags": ["向量", "缓存"],
+      "keywords": ["Redis", "向量", "检索"],
+      "url": "https://redis.io/",
+      "image": "https://logo.clearbit.com/redis.io"
+    },
+    {
+      "slug": "supabase-vector",
+      "name": "Supabase",
+      "summary": "云端数据库与向量检索能力。",
+      "tags": ["向量", "平台"],
+      "keywords": ["Supabase", "向量", "数据库"],
+      "url": "https://supabase.com/",
+      "image": "https://logo.clearbit.com/supabase.com"
+    }
+  ]
+}

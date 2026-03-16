@@ -1,0 +1,390 @@
+[
+  {
+    "id": "leiphone-ai",
+    "name": "雷锋网 AI",
+    "source": "雷锋网",
+    "url": "https://www.leiphone.com/feed/categoryRss/name/ai",
+    "category": "aigc",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["热点", "AIGC"]
+  },
+  {
+    "id": "leiphone-academic",
+    "name": "雷锋网 学术",
+    "source": "雷锋网",
+    "url": "https://www.leiphone.com/feed/categoryRss/name/academic",
+    "category": "ml",
+    "section": "blog",
+    "lang": "cn",
+    "tags": ["论文", "研究"]
+  },
+  {
+    "id": "leiphone-robot",
+    "name": "雷锋网 机器人",
+    "source": "雷锋网",
+    "url": "https://www.leiphone.com/feed/categoryRss/name/robot",
+    "category": "robotics",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["机器人", "硬件"]
+  },
+  {
+    "id": "leiphone-dev",
+    "name": "雷锋网 研习社",
+    "source": "雷锋网",
+    "url": "https://www.leiphone.com/feed/categoryRss/name/yanxishe",
+    "category": "ml",
+    "section": "blog",
+    "lang": "cn",
+    "tags": ["开发", "算法"]
+  },
+  {
+    "id": "36kr-main",
+    "name": "36氪",
+    "source": "36氪",
+    "url": "https://36kr.com/feed",
+    "category": "general",
+    "section": "industry",
+    "lang": "cn",
+    "tags": ["行业", "融资"],
+    "keywords": [
+      "AI",
+      "人工智能",
+      "大模型",
+      "AIGC",
+      "生成式",
+      "机器学习",
+      "深度学习",
+      "机器人",
+      "自动驾驶",
+      "模型",
+      "算法",
+      "智能",
+      "大语言模型",
+      "LLM",
+      "多模态",
+      "算力",
+      "芯片"
+    ]
+  },
+  {
+    "id": "36kr-ai",
+    "name": "36氪 AI 搜索",
+    "source": "36氪",
+    "url": "https://rsshub.app/36kr/search/articles/AI",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["热点", "行业"]
+  },
+  {
+    "id": "36kr-ai-cn",
+    "name": "36氪 人工智能",
+    "source": "36氪",
+    "url": "https://rsshub.app/36kr/search/articles/人工智能",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["热点", "行业"]
+  },
+  {
+    "id": "36kr-llm",
+    "name": "36氪 大模型",
+    "source": "36氪",
+    "url": "https://rsshub.app/36kr/search/articles/大模型",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["大模型", "行业"]
+  },
+  {
+    "id": "ithome",
+    "name": "IT之家",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/rss/",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["快讯"]
+  },
+  {
+    "id": "sspai",
+    "name": "少数派",
+    "source": "少数派",
+    "url": "https://sspai.com/feed",
+    "category": "general",
+    "section": "tools",
+    "lang": "cn",
+    "tags": ["工具", "产品"],
+    "keywords": ["AI", "人工智能", "AIGC", "工具", "模型", "插件", "大模型", "多模态"]
+  },
+  {
+    "id": "geekpark",
+    "name": "极客公园",
+    "source": "极客公园",
+    "url": "http://www.geekpark.net/rss",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["科技", "产品"]
+  },
+  {
+    "id": "ifanr",
+    "name": "爱范儿",
+    "source": "爱范儿",
+    "url": "https://www.ifanr.com/feed",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["科技", "产品"]
+  },
+  {
+    "id": "huxiu",
+    "name": "虎嗅",
+    "source": "虎嗅",
+    "url": "https://www.huxiu.com/rss/0.xml",
+    "category": "general",
+    "section": "industry",
+    "lang": "cn",
+    "tags": ["行业", "商业"]
+  },
+  {
+    "id": "thepaper-tech",
+    "name": "澎湃新闻 科技",
+    "source": "澎湃新闻",
+    "url": "https://rsshub.app/thepaper/channel/25950",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["权威", "科技"],
+    "keywords": ["AI", "人工智能", "大模型", "AIGC", "生成式", "机器学习", "智能"]
+  },
+  {
+    "id": "cctv-tech",
+    "name": "央视新闻 科技",
+    "source": "央视新闻",
+    "url": "https://rsshub.app/cctv/tech",
+    "category": "general",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["权威", "科技"],
+    "keywords": ["AI", "人工智能", "大模型", "AIGC", "生成式", "机器学习", "智能", "算力"]
+  },
+  {
+    "id": "qbitai",
+    "name": "量子位",
+    "source": "量子位",
+    "url": "https://rsshub.app/wordpress/https%3A%2F%2Fwww.qbitai.com",
+    "category": "aigc",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["前沿", "产品"],
+    "keywords": ["AI", "人工智能", "大模型", "AIGC", "生成式", "机器人"]
+  },
+  {
+    "id": "jiqizhixin",
+    "name": "机器之心",
+    "source": "机器之心",
+    "url": "https://rsshub.app/wechat/wasi/AI_era",
+    "category": "cv",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["前沿", "研究"]
+  },
+  {
+    "id": "aitoday",
+    "name": "新智元",
+    "source": "新智元",
+    "url": "https://rsshub.app/wechat/wasi/aitoday",
+    "category": "nlp",
+    "section": "latest",
+    "lang": "cn",
+    "tags": ["热点", "研究"]
+  },
+  {
+    "id": "arxiv-ai",
+    "name": "arXiv cs.AI",
+    "source": "arXiv",
+    "url": "https://export.arxiv.org/rss/cs.AI",
+    "category": "ml",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["论文", "研究"]
+  },
+  {
+    "id": "arxiv-cv",
+    "name": "arXiv cs.CV",
+    "source": "arXiv",
+    "url": "https://export.arxiv.org/rss/cs.CV",
+    "category": "cv",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["论文", "视觉"]
+  },
+  {
+    "id": "arxiv-nlp",
+    "name": "arXiv cs.CL",
+    "source": "arXiv",
+    "url": "https://export.arxiv.org/rss/cs.CL",
+    "category": "nlp",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["论文", "NLP"]
+  },
+  {
+    "id": "arxiv-robotics",
+    "name": "arXiv cs.RO",
+    "source": "arXiv",
+    "url": "https://export.arxiv.org/rss/cs.RO",
+    "category": "robotics",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["论文", "机器人"]
+  },
+  {
+    "id": "openai-news",
+    "name": "OpenAI News",
+    "source": "OpenAI",
+    "url": "https://openai.com/news/rss.xml",
+    "category": "general",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["官方", "发布"]
+  },
+  {
+    "id": "deepmind-blog",
+    "name": "DeepMind Blog",
+    "source": "DeepMind",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "category": "general",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["研究", "发布"]
+  },
+  {
+    "id": "google-research",
+    "name": "Google Research",
+    "source": "Google Research",
+    "url": "https://research.google/blog/rss/",
+    "category": "general",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["研究", "发布"]
+  },
+  {
+    "id": "huggingface-blog",
+    "name": "Hugging Face Blog",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "category": "general",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["开源", "产品"]
+  },
+  {
+    "id": "microsoft-ai",
+    "name": "Microsoft AI Blog",
+    "source": "Microsoft",
+    "url": "https://blogs.microsoft.com/ai/feed/",
+    "category": "general",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["企业", "发布"]
+  },
+  {
+    "id": "nvidia-dev",
+    "name": "NVIDIA Developer Blog",
+    "source": "NVIDIA",
+    "url": "https://developer.nvidia.com/blog/feed/",
+    "category": "general",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["算力", "工具"],
+    "keywords": ["AI", "AIGC", "deep learning", "machine learning", "LLM", "GPU", "robot"]
+  },
+  {
+    "id": "aws-ml",
+    "name": "AWS Machine Learning Blog",
+    "source": "AWS",
+    "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "category": "general",
+    "section": "blog",
+    "lang": "en",
+    "tags": ["云服务", "实践"],
+    "keywords": ["AI", "machine learning", "LLM", "AIGC", "NLP", "vision"]
+  },
+  {
+    "id": "techcrunch-ai",
+    "name": "TechCrunch AI",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/tag/artificial-intelligence/feed/",
+    "category": "general",
+    "section": "latest",
+    "lang": "en",
+    "tags": ["行业", "融资"]
+  },
+  {
+    "id": "venturebeat-ai",
+    "name": "VentureBeat AI",
+    "source": "VentureBeat",
+    "url": "https://venturebeat.com/category/ai/feed/",
+    "category": "general",
+    "section": "latest",
+    "lang": "en",
+    "tags": ["行业", "商业"]
+  },
+  {
+    "id": "mittr-ai",
+    "name": "MIT Technology Review AI",
+    "source": "MIT Tech Review",
+    "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+    "category": "general",
+    "section": "latest",
+    "lang": "en",
+    "tags": ["评论", "趋势"]
+  },
+  {
+    "id": "wired-ai",
+    "name": "Wired AI",
+    "source": "Wired",
+    "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+    "category": "general",
+    "section": "latest",
+    "lang": "en",
+    "tags": ["媒体", "趋势"]
+  },
+  {
+    "id": "verge-tech",
+    "name": "The Verge Tech",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "category": "general",
+    "section": "latest",
+    "lang": "en",
+    "tags": ["科技", "趋势"],
+    "keywords": ["AI", "artificial intelligence", "machine learning", "LLM", "AIGC", "robot"]
+  },
+  {
+    "id": "engadget",
+    "name": "Engadget",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/rss.xml",
+    "category": "general",
+    "section": "latest",
+    "lang": "en",
+    "tags": ["科技", "产品"],
+    "keywords": ["AI", "artificial intelligence", "machine learning", "LLM", "AIGC", "robot"]
+  },
+  {
+    "id": "arstechnica",
+    "name": "Ars Technica",
+    "source": "Ars Technica",
+    "url": "https://feeds.arstechnica.com/arstechnica/index/",
+    "category": "general",
+    "section": "latest",
+    "lang": "en",
+    "tags": ["科技", "深度"],
+    "keywords": ["AI", "artificial intelligence", "machine learning", "LLM", "AIGC", "robot"]
+  }
+]

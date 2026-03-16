@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>会议活动 | AI Pulse</title>
+    <meta name="theme-color" content="#0066FF" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="event-page" data-page="event">
+    <div class="ambient orb orb-1" aria-hidden="true"></div>
+    <div class="ambient orb orb-2" aria-hidden="true"></div>
+    <div class="ambient grid" aria-hidden="true"></div>
+
+    <header class="topbar glass">
+      <div class="logo">
+        <span class="logo-mark">AI</span>
+        <div class="logo-text">
+          <span class="brand">AI Pulse</span>
+          <span class="tagline">实时 AI 情报站</span>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="/">首页</a>
+        <a href="/latest.html">最新资讯</a>
+        <a href="/blogs.html">技术博客</a>
+        <a href="/apps.html">行业应用</a>
+        <a href="/tools.html">AI 工具推荐</a>
+        <a href="/global.html">外文资讯</a>
+        <a href="/about.html">关于我们</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="mode-toggle" href="/">返回首页</a>
+      </div>
+    </header>
+
+    <main class="page event-detail">
+      <section class="article-header glass">
+        <span class="article-source">会议活动</span>
+        <h1 class="article-title" id="event-title">加载中...</h1>
+        <p class="article-meta" id="event-meta">--</p>
+        <div class="article-actions" id="event-tags"></div>
+      </section>
+
+      <section class="article-body glass">
+        <h2>活动概览</h2>
+        <p class="article-summary" id="event-desc">加载中...</p>
+      </section>
+
+      <section class="article-body glass">
+        <h2>议程亮点</h2>
+        <ul class="event-agenda" id="event-agenda"></ul>
+      </section>
+
+      <section class="article-body glass">
+        <h2>关注话题</h2>
+        <div class="card-tags" id="event-topics"></div>
+        <p class="article-note" id="event-register"></p>
+      </section>
+    </main>
+
+    <script src="event.js"></script>
+  </body>
+</html>
